@@ -2,9 +2,9 @@
 
 All inputs, outputs, scripts and tables behind the pull request https://github.com/cp2k/cp2k/pull/7467. It replaces the pseudopotential `GTH-PBE0-q12` of Ti (12 valence electrons) in `data/POTENTIAL_UZH_2026.2` and the contraction coefficients of six Ti basis sets: DZVP-, TZVP- and TZV2P-MOLOPT-PBE0-GTH-q12 (`data/BASIS_MOLOPT_UZH_2026.2`) and ccGRB-D-q12, ccGRB-T-q12, ccGRB-Q-q12 (`data/BASIS_ccGRB_UZH`).
 
-![Errors of the old and the new Ti data](figures/fig_ti_two_basis_sets.png)
+![Errors with old and new pseudopotential and basis sets](figures/fig_ti_old_and_new_basis_sets.png)
 
-Errors are pseudopotential minus all-electron values, all calculated with PBE0; positive values: too large. The lattice constant is a at fixed cell shape. Panels (a) and (b): the Ti pseudopotential and the contraction coefficients of Ti TZV2P-MOLOPT-PBE0-GTH change. Panels (c) and (d): only the Ti pseudopotential changes, aug-TZVP-MOLOPT-GTH stays as it is.
+Bars: mean absolute error against all-electron calculations, all with PBE0, for TiO₂ (rutile, anatase), CaTiO₃, MgTiO₃ and TiS₂; points: the single crystals. The lattice constant is a at fixed cell shape. All values, also for the other basis sets: `crystals.csv`.
 
 Names in this repository:
 
