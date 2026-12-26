@@ -1,0 +1,73 @@
+quantity,molecule,potential,all-electron,error
+bond length (mA),TiH4,GTH-PBE0,1.6951 A,+9.32
+stretching frequency (%),TiH4,GTH-PBE0,,-0.75
+HOMO-LUMO gap (meV),TiH4,GTH-PBE0,5.995 eV,+20.67
+bond length (mA),TiH4,GTH-PBE,1.6951 A,+1.27
+stretching frequency (%),TiH4,GTH-PBE,,-0.15
+HOMO-LUMO gap (meV),TiH4,GTH-PBE,5.995 eV,+15.75
+bond length (mA),TiH4,GTH-PBE0-new,1.6951 A,+0.67
+stretching frequency (%),TiH4,GTH-PBE0-new,,+0.01
+HOMO-LUMO gap (meV),TiH4,GTH-PBE0-new,5.995 eV,+22.33
+bond length (mA),TiF4,GTH-PBE0,1.7413 A,+12.49
+stretching frequency (%),TiF4,GTH-PBE0,,-0.68
+HOMO-LUMO gap (meV),TiF4,GTH-PBE0,9.488 eV,+70.51
+bond length (mA),TiF4,GTH-PBE,1.7413 A,+2.65
+stretching frequency (%),TiF4,GTH-PBE,,-0.06
+HOMO-LUMO gap (meV),TiF4,GTH-PBE,9.488 eV,+1.98
+bond length (mA),TiF4,GTH-PBE0-new,1.7413 A,+1.40
+stretching frequency (%),TiF4,GTH-PBE0-new,,+0.05
+HOMO-LUMO gap (meV),TiF4,GTH-PBE0-new,9.488 eV,+12.29
+bond length (mA),TiCl4,GTH-PBE0,2.1649 A,+11.92
+stretching frequency (%),TiCl4,GTH-PBE0,,-0.56
+HOMO-LUMO gap (meV),TiCl4,GTH-PBE0,5.929 eV,+38.39
+bond length (mA),TiCl4,GTH-PBE,2.1649 A,+2.43
+stretching frequency (%),TiCl4,GTH-PBE,,-0.03
+HOMO-LUMO gap (meV),TiCl4,GTH-PBE,5.929 eV,+4.13
+bond length (mA),TiCl4,GTH-PBE0-new,2.1649 A,+1.32
+stretching frequency (%),TiCl4,GTH-PBE0-new,,+0.09
+HOMO-LUMO gap (meV),TiCl4,GTH-PBE0-new,5.929 eV,+12.25
+bond length (mA),TiF3,GTH-PBE0,1.7707 A,+14.10
+stretching frequency (%),TiF3,GTH-PBE0,,-0.73
+HOMO-LUMO gap (meV),TiF3,GTH-PBE0,4.794 eV,+87.71
+bond length (mA),TiF3,GTH-PBE,1.7707 A,+3.75
+stretching frequency (%),TiF3,GTH-PBE,,-0.19
+HOMO-LUMO gap (meV),TiF3,GTH-PBE,4.794 eV,+98.98
+bond length (mA),TiF3,GTH-PBE0-new,1.7707 A,+2.31
+stretching frequency (%),TiF3,GTH-PBE0-new,,-0.10
+HOMO-LUMO gap (meV),TiF3,GTH-PBE0-new,4.794 eV,+100.65
+bond length (mA),TiO,GTH-PBE0,1.5693 A,+14.37
+stretching frequency (%),TiO,GTH-PBE0,,-0.68
+HOMO-LUMO gap (meV),TiO,GTH-PBE0,1.518 eV,+38.07
+bond length (mA),TiO,GTH-PBE,1.5693 A,+4.63
+stretching frequency (%),TiO,GTH-PBE,,-0.02
+HOMO-LUMO gap (meV),TiO,GTH-PBE,1.518 eV,+10.48
+bond length (mA),TiO,GTH-PBE0-new,1.5693 A,+3.74
+stretching frequency (%),TiO,GTH-PBE0-new,,+0.16
+HOMO-LUMO gap (meV),TiO,GTH-PBE0-new,1.518 eV,+7.18
+bond length (mA),TiO2,GTH-PBE0,1.6272 A,+12.75
+stretching frequency (%),TiO2,GTH-PBE0,,-0.67
+HOMO-LUMO gap (meV),TiO2,GTH-PBE0,4.393 eV,+3.59
+bond length (mA),TiO2,GTH-PBE,1.6272 A,+3.37
+stretching frequency (%),TiO2,GTH-PBE,,-0.02
+HOMO-LUMO gap (meV),TiO2,GTH-PBE,4.393 eV,+7.12
+bond length (mA),TiO2,GTH-PBE0-new,1.6272 A,+2.60
+stretching frequency (%),TiO2,GTH-PBE0-new,,+0.10
+HOMO-LUMO gap (meV),TiO2,GTH-PBE0-new,4.393 eV,-2.46
+bond length (mA),TiS2,GTH-PBE0,2.0650 A,+11.61
+stretching frequency (%),TiS2,GTH-PBE0,,-0.61
+HOMO-LUMO gap (meV),TiS2,GTH-PBE0,3.429 eV,-13.12
+bond length (mA),TiS2,GTH-PBE,2.0650 A,+2.54
+stretching frequency (%),TiS2,GTH-PBE,,-0.06
+HOMO-LUMO gap (meV),TiS2,GTH-PBE,3.429 eV,+6.16
+bond length (mA),TiS2,GTH-PBE0-new,2.0650 A,+1.75
+stretching frequency (%),TiS2,GTH-PBE0-new,,+0.07
+HOMO-LUMO gap (meV),TiS2,GTH-PBE0-new,3.429 eV,+9.63
+bond length (mA),TiCO4,GTH-PBE0,2.0811 A,+14.58
+stretching frequency (%),TiCO4,GTH-PBE0,,-1.36
+HOMO-LUMO gap (meV),TiCO4,GTH-PBE0,2.192 eV,+33.06
+bond length (mA),TiCO4,GTH-PBE,2.0811 A,+3.39
+stretching frequency (%),TiCO4,GTH-PBE,,-0.44
+HOMO-LUMO gap (meV),TiCO4,GTH-PBE,2.192 eV,+12.52
+bond length (mA),TiCO4,GTH-PBE0-new,2.0811 A,+1.38
+stretching frequency (%),TiCO4,GTH-PBE0-new,,-0.08
+HOMO-LUMO gap (meV),TiCO4,GTH-PBE0-new,2.192 eV,+4.12

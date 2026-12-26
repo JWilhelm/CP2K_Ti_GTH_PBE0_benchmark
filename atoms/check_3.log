@@ -1,0 +1,8 @@
+Ti_q12 PBE0: root mean square (largest) error in meV; fitted = fit configurations, free/r5/r3.5; new = other configurations and r4.2
+                                      semicore             valence               empty              energy              3d all
+aug_10             fitted       13.8 (  -48.9)       6.0 (   13.5)      20.6 (  102.8)       7.0 (  -13.4)       7.6 (  -17.5)
+aug_10             new          16.5 (  -44.2)       5.8 (  -15.4)      20.4 (   70.7)       8.4 (  -17.0)       8.7 (   16.0)
+aug_3              fitted       17.3 (  -59.9)       7.1 (   17.1)      27.0 (  124.2)      10.0 (   29.0)       9.4 (  -25.2)
+aug_3              new          20.4 (  -51.5)       7.3 (  -23.0)      26.8 (   84.0)       8.0 (   20.4)      11.5 (  -23.0)
+three_10           fitted       15.2 (  -53.3)       6.8 (   13.6)      24.7 (  112.8)       9.7 (   21.1)       8.9 (  -22.8)
+three_10           new          18.1 (  -45.8)       6.7 (  -20.7)      24.7 (   76.7)       8.9 (  -21.3)      11.1 (   22.4)

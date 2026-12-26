@@ -1,0 +1,11 @@
+/scratch/.../moleintor.py:282: UserWarning: Function int1e_r2_origi_sph not found.  Set its comp to 1
+  warnings.warn('Function %s not found.  Set its comp to 1' % intor_name)
+TiS2 aug_10 0.0 -854.2841948161374
+TiS2 aug_10 -0.02 -854.2837340118416
+TiS2 aug_10 0.02 -854.2838435400004
+TiS2 aug_10 -0.04 -854.2823930713809
+TiS2 aug_10 0.04 -854.2827441436033
+TiS2 aug_10 -0.06 -854.2800997812731
+TiS2 aug_10 0.06 -854.2809567636796
+TiS2 aug_10 -0.08 -854.2767776394365
+TiS2 aug_10 0.08 -854.2785379758717

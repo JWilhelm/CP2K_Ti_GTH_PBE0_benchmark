@@ -1,0 +1,17 @@
+basis set                                         aug_10                 aug_3              three_10
+DZVP-MOLOPT-PBE0-GTH-q12              6214   9356   3395    5745   8753   3226    5971   8965   3211
+TZVP-MOLOPT-PBE0-GTH-q12              5543   6233    838    5245   5971    871    5464   6166    845
+TZV2P-MOLOPT-PBE0-GTH-q12             5543   6233    838    5245   5971    871    5464   6166    845
+DZVP-MOLOPT-PBE-GTH-q12                817   2351   1777     444   1832   1578     490   1880   1583
+TZVP-MOLOPT-PBE-GTH-q12                461    682    309     300    543    315     343    572    305
+TZV2P-MOLOPT-PBE-GTH-q12               461    682    309     300    543    315     343    572    305
+DZVP-MOLOPT-SR-GTH-q12                 630   2111   1800     475   1798   1612     449   1771   1614
+TZVP-MOLOPT-SR-GTH-q12                 479    549    290     337    386    252     312    348    238
+TZV2P-MOLOPT-SR-GTH-q12                473    570    311     334    414    277     309    372    260
+aug-DZVP-MOLOPT-GTH-q12-tier-1         487    538    310     435    512    334     407    490    341
+aug-DZVP-MOLOPT-GTH-q12-tier-2         487    538    310     435    512    334     407    490    341
+aug-TZVP-MOLOPT-GTH-q12-tier-1         423    361     74     255    209     53     300    231     68
+aug-TZVP-MOLOPT-GTH-q12-tier-2         423    361     74     255    209     53     300    231     68
+ccGRB-D-q12                           6297   7297   1350    5877   6888   1311    6098   7130   1331
+ccGRB-T-q12                           5382   5998    740    4889   5488    665    5112   5738    692
+ccGRB-Q-q12                           5171   5687    608    4656   5121    506    4887   5382    537
