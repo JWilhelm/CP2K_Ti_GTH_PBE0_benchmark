@@ -281,6 +281,7 @@ MgTiO3,PBE0,lattice constant,DZVP-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,+0.220,
 MgTiO3,PBE0,band gap,DZVP-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,5.9870,6.1188,,-132,
 MgTiO3,PBE,lattice constant,TZV2P-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,+0.969,+0.831,+0.138,+7.0,0.40
 MgTiO3,PBE,band gap,TZV2P-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,3.7070,3.6838,,+23,
+MgTiO3,PBE0,lattice constant,TZV2P-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,-0.186,-0.340,+0.154,+7.8,1.70
 MgTiO3,PBE0,band gap,TZV2P-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,6.1303,6.1188,,+12,
 MgTiO3,PBE,lattice constant,TZVP-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,+1.120,+0.831,+0.288,+14.6,0.33
 MgTiO3,PBE,band gap,TZVP-MOLOPT-PBE0-GTH-optimised,GTH-PBE0-new,3.7021,3.6838,,+18,

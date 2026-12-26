@@ -85,6 +85,18 @@ Mean absolute errors of the five crystals with PBE0 (lattice constant in mÅ / b
 
 `crystals.csv` lists every crystal, functional, basis set and pseudopotential. A lattice constant is the minimum of a cubic polynomial through five energies.
 
+### Basis sets optimised on molecules
+
+As a second way, exponents and contractions of the three Ti basis sets DZVP-, TZVP- and TZV2P-MOLOPT-PBE0-GTH were optimised with OPTIMIZE_BASIS on molecules, for the new pseudopotential (`scripts/basis_training.py`, `scripts/optimise_basis.sh`). Mean absolute errors of the PBE0 lattice constants in mÅ, all with the new pseudopotential:
+
+| Ti basis set | old basis set | new contractions | optimised on molecules |
+|---|---|---|---|
+| DZVP-MOLOPT-PBE0-GTH | 11.4 | 20.9 | 15.8 |
+| TZVP-MOLOPT-PBE0-GTH | 13.4 | 7.3 | 7.3 |
+| TZV2P-MOLOPT-PBE0-GTH | 33.4 | 5.1 | 6.2 |
+
+The optimised sets are not better than the new contractions, so the pull request contains the new contractions (TZVP, TZV2P), which keep the old exponents, and the old DZVP set.
+
 ### Plane-wave cutoff
 
 `crystals/plane_wave_cutoff`: PBE lattice constant of CaTiO₃ with TZV2P-MOLOPT-PBE0-GTH, relative to 3.84 Å, in %. The old and the new pseudopotential need the same cutoff.
