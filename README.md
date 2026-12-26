@@ -4,14 +4,15 @@ All inputs, outputs, scripts and tables behind the pull request https://github.c
 
 ![Errors of PBE0 lattice constants and band gaps](figures/fig_ti_lattice_constants_and_gaps.png)
 
-Errors against all-electron calculations, all with PBE0. (a) Lattice constants: averages over TiO₂ (rutile, anatase), CaTiO₃, MgTiO₃ and TiS₂; points: the single crystals; a at fixed cell shape. (b) Band gaps with aug-TZVP-MOLOPT-GTH, which is not changed. All values, also for the other basis sets: `crystals.csv`. For DZVP-MOLOPT-PBE0-GTH and ccGRB-D, the old contractions give better lattice constants with the new pseudopotential, so the pull request does not change them.
+Errors against all-electron calculations, all with PBE0. (a) Lattice constants: averages over TiO₂ (rutile, anatase), CaTiO₃, MgTiO₃ and TiS₂; points: the single crystals; a at fixed cell shape. (b) Band gaps with aug-TZVP-MOLOPT-GTH tier 2, which is not changed. All values, also for the other basis sets: `crystals.csv`. For DZVP-MOLOPT-PBE0-GTH and ccGRB-D, the old contractions give better lattice constants with the new pseudopotential, so the pull request does not change them.
 
 Names in this repository:
 
 - `GTH-PBE0` is the old Ti pseudopotential,
 - `GTH-PBE0-new` is the new one (in the pull request `GTH-PBE0-q12`; in the inputs `GTH-aug_10`, file `data/POTENTIAL_NEW`),
 - `GTH-PBE` is the pseudopotential made for PBE, for comparison,
-- a basis set with `-new` at the end has the new Ti contraction (in the inputs `NEW-...`, file `data/BASIS_NEW`); in the pull request it has the old name.
+- a basis set with `-new` at the end has the new Ti contraction (in the inputs `NEW-...`, file `data/BASIS_NEW`); in the pull request it has the old name (only the four sets named above),
+- a basis set with `-optimised` at the end has Ti exponents and contractions optimised on molecules (in the inputs `OPT-...`, file `data/BASIS_OPTIMISED`); it is not in the pull request.
 
 ## The potential and the basis sets belong together
 
@@ -29,7 +30,7 @@ Mean absolute error of the PBE lattice constants of the five crystals in % (all 
 | ccGRB-Q | 0.54 | 1.12 | 0.09 |
 | TZV2P-MOLOPT-PBE-GTH | 0.15 | 0.06 | not changed |
 | TZV2P-MOLOPT-SR-GTH | 0.59 | 0.06 | not changed |
-| aug-TZVP-MOLOPT-GTH | 0.31 | 0.12 | not changed |
+| aug-TZVP-MOLOPT-GTH-tier-1 | 0.31 | 0.12 | not changed |
 
 The names of the ccGRB basis sets contain no functional, so they are also used with `GTH-PBE`. With `GTH-PBE`, the mean absolute errors with the old and the new contractions are 0.37 and 0.24 % (ccGRB-D), 0.21 and 0.22 % (ccGRB-T), 0.56 and 0.10 % (ccGRB-Q).
 
@@ -79,7 +80,8 @@ Mean absolute errors of the five crystals with PBE0 (lattice constant in mÅ / b
 |---|---|---|
 | `large` (converged) | 23.5 / 24 | 3.5 / 13 |
 | TZV2P-MOLOPT-PBE0-GTH | 26.6 / 23 | 5.1 / 17 |
-| aug-TZVP-MOLOPT-GTH (basis set not changed) | 8.9 / 61 | 3.1 / 7 |
+| aug-TZVP-MOLOPT-GTH tier 1 (basis set not changed) | 8.9 / 61 | 3.1 / 7 |
+| aug-TZVP-MOLOPT-GTH tier 2 (basis set not changed) | not calculated / 53 | not calculated / 9 |
 
 `crystals.csv` lists every crystal, functional, basis set and pseudopotential. A lattice constant is the minimum of a cubic polynomial through five energies.
 
@@ -98,7 +100,7 @@ Mean absolute errors of the five crystals with PBE0 (lattice constant in mÅ / b
 - Ti in the diamond structure: ε = 0.30, with `GTH-PBE` 0.09 (old pseudopotential 0.74).
 - TiF₃ molecule: HOMO-LUMO gap 101 meV too large, with `GTH-PBE` 99 meV, with the old pseudopotential 88 meV. TiF₄, TiCl₄, TiH₄ and TiS₂ have larger gap errors than with `GTH-PBE` (by 3 to 10 meV), but the bonds of all eight molecules are more accurate.
 - DZVP-MOLOPT-PBE0-GTH and ccGRB-D: with the new pseudopotential, the old contraction gives a smaller mean error of the lattice constants than the new one (0.34 and 0.18 % against 0.45 and 0.28 %). The old contractions make the lattice constants too small and the small basis sets make them too large; the two errors partly cancel. The new contractions of all six sets are made in the same way, so that the errors decrease from DZVP to TZV2P and from ccGRB-D to ccGRB-Q.
-- aug-TZVP-MOLOPT-GTH for TiS₂: error of the PBE lattice constant -0.30 % (old pseudopotential -0.29 %).
+- aug-TZVP-MOLOPT-GTH tier 1 for TiS₂: error of the PBE lattice constant -0.30 % (old pseudopotential -0.29 %).
 
 ## All-electron energies of CaTiO₃ and the quadrature grid
 

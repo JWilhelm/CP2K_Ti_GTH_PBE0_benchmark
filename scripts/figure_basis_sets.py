@@ -12,7 +12,7 @@ fig, ax = plt.subplots(1, 2, figsize=(9.6, 4.4), constrained_layout=True); a, b 
 for i, (new, p, c, n) in enumerate((("", "old", RED, "old pseudopotential, old basis set"), ("", "aug_10", ORANGE, "new pseudopotential, old basis set"), ("new-", "aug_10", BLUE, "new pseudopotential, new basis set"))):
     for k, s in enumerate(("TZVP", "TZV2P")):
         e = [abs(v[x, "lattice constant", new + s, p]) for x in T]; x = k + 0.27 * (i - 1); print("lattice", s, n, round(sum(e) / 5, 1))
-        a.bar(x, sum(e) / 5, 0.25, color=c, edgecolor="black", linewidth=0.5, label=n if k == 0 else None); a.plot([x] * 5, e, "o", ms=3, mfc="white", mec="black", mew=0.7, zorder=3)
+        a.bar(x, sum(e) / 5, 0.25, color=c, edgecolor="black", linewidth=0.5, label=n if k == 0 else None); a.plot([x + 0.035 * (j - 2) for j in range(5)], e, "o", ms=3, mfc="white", mec="black", mew=0.7, zorder=3)
 a.set_ylim(0, 100); a.yaxis.set_major_locator(MultipleLocator(20)); a.set_xticks((0, 1)); a.set_xticklabels(("TZVP-MOLOPT-\nPBE0-GTH", "TZV2P-MOLOPT-\nPBE0-GTH")); a.set_ylabel("Mean absolute error of lattice constant (mÅ)")
 for i, (p, c, n) in enumerate((("old", RED, "old pseudopotential"), ("aug_10", BLUE, "new pseudopotential"))):
     e = [v[x, "band gap", sys.argv[2], p] for x in T]; print("gap", n, e, round(sum(map(abs, e)) / 5, 1)); b.bar([k + 0.38 * (i - 0.5) for k in range(5)], e, 0.36, color=c, edgecolor="black", linewidth=0.5, label=n)
