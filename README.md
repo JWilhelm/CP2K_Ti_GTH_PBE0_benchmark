@@ -1,10 +1,10 @@
 # Benchmark of the new Ti pseudopotential GTH-PBE0-q12 and its basis sets in CP2K
 
-All inputs, outputs, scripts and tables behind the pull request PULL_REQUEST_LINK. It replaces the pseudopotential `GTH-PBE0-q12` of Ti (12 valence electrons) in `data/POTENTIAL_UZH_2026.2` and the contraction coefficients of six Ti basis sets: DZVP-, TZVP- and TZV2P-MOLOPT-PBE0-GTH-q12 (`data/BASIS_MOLOPT_UZH_2026.2`) and ccGRB-D-q12, ccGRB-T-q12, ccGRB-Q-q12 (`data/BASIS_ccGRB_UZH`).
+All inputs, outputs, scripts and tables behind the pull request https://github.com/cp2k/cp2k/pull/7467. It replaces the pseudopotential `GTH-PBE0-q12` of Ti (12 valence electrons) in `data/POTENTIAL_UZH_2026.2` and the contraction coefficients of six Ti basis sets: DZVP-, TZVP- and TZV2P-MOLOPT-PBE0-GTH-q12 (`data/BASIS_MOLOPT_UZH_2026.2`) and ccGRB-D-q12, ccGRB-T-q12, ccGRB-Q-q12 (`data/BASIS_ccGRB_UZH`).
 
 ![Errors of the old and the new Ti data](figures/fig_ti_old_new.png)
 
-Errors are pseudopotential minus all-electron values, all calculated with PBE0. Only the Ti pseudopotential and the Ti basis set differ between the red and the blue bars.
+Errors are pseudopotential minus all-electron values, all calculated with PBE0. Positive values: too large. The lattice constant is a at fixed cell shape. Basis set: TZV2P-MOLOPT-PBE0-GTH. Only the Ti pseudopotential and the Ti contraction coefficients differ between the red and the blue bars.
 
 Names in this repository:
 
@@ -30,6 +30,8 @@ Mean absolute error of the PBE lattice constants of the five crystals in % (all 
 | TZV2P-MOLOPT-PBE-GTH | 0.15 | 0.06 | not changed |
 | TZV2P-MOLOPT-SR-GTH | 0.59 | 0.06 | not changed |
 | aug-TZVP-MOLOPT-GTH | 0.31 | 0.12 | not changed |
+
+The names of the ccGRB basis sets contain no functional, so they are also used with `GTH-PBE`. With `GTH-PBE`, the mean absolute errors with the old and the new contractions are 0.37 and 0.24 % (ccGRB-D), 0.21 and 0.22 % (ccGRB-T), 0.56 and 0.10 % (ccGRB-Q).
 
 ## Tests
 
@@ -106,6 +108,6 @@ The first all-electron PBE0 energies of CaTiO₃ did not lie on a smooth curve (
 
 `scripts/fit.py` fits all parameters of the pseudopotential to all-electron PBE0 levels and total-energy differences of the atom and its ions. An additional term keeps the energy that the atom loses with the basis set aug-TZVP-MOLOPT-GTH small, so that this basis set, which stays unchanged in CP2K, works with the new pseudopotential. Several fits with a different strength of this term were compared; `atoms/check_*.log` contains the atomic errors of all of them (names such as `aug_3`, `three_10`), and `aug_10` was chosen.
 
-`scripts/new_contractions.py` makes the contractions: exponents, number of functions and polarisation functions stay; the first functions of s, p and d are natural orbitals of the pseudo atom, the others the remaining part of the old functions. The new sets are not more linearly dependent than the old ones except ccGRB-Q in rutile (condition number of the overlap matrix 5.9E6, old 1.9E6; TZV2P-MOLOPT-PBE0-GTH 3.7E4, old 1.8E6).
+`scripts/new_contractions.py` makes the contractions: exponents, number of functions and polarisation functions stay; the first functions of s, p and d are natural orbitals of the pseudo atom, the others the remaining part of the old functions. This is done for each basis set separately; the second p contraction of DZVP-MOLOPT-PBE0-GTH therefore differs from those of TZVP- and TZV2P-MOLOPT-PBE0-GTH. The new sets are not more linearly dependent than the old ones except ccGRB-Q in rutile (condition number of the overlap matrix 5.9E6, old 1.9E6; TZV2P-MOLOPT-PBE0-GTH 3.7E4, old 1.8E6).
 
 The all-electron basis sets of the crystals (`QZ-AE-RADII`, for TiS₂ `QZ-DIFFUSE`) belong to a manuscript in preparation and are not included yet; their exponents and coefficients were taken out of the outputs. Everything else in the outputs is unchanged. Paths and names of users in the inputs and outputs were replaced by `/scratch/...`.
